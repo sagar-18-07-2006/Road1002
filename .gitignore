@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights (don't commit large binaries)
+*.pt
+*.pth
+yolov8n.pt
+
+# Outputs / logs
+outputs/
+video_storage/
+*.log
+
+# VSCode
+.vscode/
+
+# Windows
+Thumbs.db
+ehthumbs.db

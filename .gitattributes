@@ -1,0 +1,18 @@
+# Normalize text files and treat model weights as binary
+* text=auto
+
+# Ensure common scripts use LF in the repo
+*.sh text eol=lf
+*.py text eol=lf
+*.ipynb text=auto
+
+# Mark common binary model files as binary so Git won't attempt EOL conversion
+*.pt binary
+*.pth binary
+*.onnx binary
+*.tflite binary
+
+# Large archives
+*.zip binary
+*.tar binary
+*.gz binary
